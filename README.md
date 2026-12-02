@@ -46,7 +46,7 @@ Prediksi_Performance_Index_Mahasiswa/
 
 ```bash
 pip install -r requirements.txt
-python main.py
+jupyter notebook
 ```
 
 Waktu eksekusi sekitar 30 detik untuk `main.ipynb` dan sekitar 4 menit untuk notebook Milestone 3. Seluruh hasil memakai `random_state = 42`, sehingga angka akan sama setiap kali dijalankan dengan versi library yang sama (lihat `outputs/versi_lingkungan.txt`).
