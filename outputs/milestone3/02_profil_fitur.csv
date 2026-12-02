@@ -1,0 +1,6 @@
+,Tipe data,Jenis,Nilai unik,Min,Max,Missing,Varians,Skewness,Proporsi nilai terbanyak (%)
+Hours Studied,int64,Numerik diskret,9,1,9,0,6.6893,-0.0042,11.6105
+Previous Scores,int64,Numerik diskret,60,40,99,0,299.3648,0.0143,2.2031
+Sleep Hours,int64,Numerik diskret,6,4,9,0,2.8876,-0.0497,18.1692
+Sample Question Papers Practiced,int64,Numerik diskret,10,0,9,0,8.1916,-0.0432,10.8635
+Extracurricular Activities,str,Kategorikal biner,2,0,1,0,0.25,0.0122,50.3039

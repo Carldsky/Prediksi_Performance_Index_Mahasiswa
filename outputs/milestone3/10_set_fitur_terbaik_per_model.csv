@@ -1,0 +1,6 @@
+Model,Eksperimen,Set fitur,Jumlah fitur,CV RMSE
+Gradient Boosting,A,Original,5,2.1139
+KNN,C,Selected,2,2.3798
+Linear Regression,A,Original,5,2.037
+Random Forest,B,Engineered,9,2.3294
+Ridge,A,Original,5,2.037

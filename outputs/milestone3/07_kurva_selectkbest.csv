@@ -1,0 +1,26 @@
+k,Model,CV RMSE,CV RMSE std
+1,Linear Regression,7.7262,0.044
+1,Ridge,7.7262,0.044
+1,KNN,8.1635,0.1042
+1,Random Forest,7.768,0.039
+1,Gradient Boosting,7.7636,0.0371
+2,Linear Regression,2.2715,0.0496
+2,Ridge,2.2715,0.0496
+2,KNN,2.4004,0.0397
+2,Random Forest,2.3835,0.04
+2,Gradient Boosting,2.3281,0.0407
+3,Linear Regression,2.1462,0.0598
+3,Ridge,2.1462,0.0598
+3,KNN,2.4136,0.1008
+3,Random Forest,2.486,0.0651
+3,Gradient Boosting,2.2178,0.0543
+4,Linear Regression,2.0655,0.0334
+4,Ridge,2.0655,0.0334
+4,KNN,2.699,0.1263
+4,Random Forest,2.3934,0.0428
+4,Gradient Boosting,2.1464,0.0281
+5,Linear Regression,2.0375,0.0296
+5,Ridge,2.0375,0.0296
+5,KNN,3.0066,0.0533
+5,Random Forest,2.3486,0.0321
+5,Gradient Boosting,2.1247,0.0265

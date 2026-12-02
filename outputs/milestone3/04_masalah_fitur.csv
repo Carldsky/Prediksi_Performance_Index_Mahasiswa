@@ -1,0 +1,7 @@
+Masalah,Bukti (data latih),Implikasi
+Previous Scores mendominasi,r = 0.915; MI = 0.936,Model sangat bergantung pada satu fitur
+Tiga fitur lemah secara univariat,"|r| Sleep = 0.048, Papers = 0.032, Ekstra = 0.023",Kandidat dibuang oleh metode filter; perlu diuji apakah benar tidak relevan
+Fitur lemah tetap signifikan secara multivariat,"t OLS: Sleep = 35.0, Papers = 23.6, Ekstra = 12.5",Ukuran univariat bisa menyesatkan untuk dataset ini
+Tidak ada redundansi,VIF maksimum = 1.0010,Tidak ada fitur asli yang perlu dibuang karena tumpang tindih
+Nilai fitur diskret dan rentang sempit,"Jam belajar 9 nilai, jam tidur 6 nilai, latihan soal 10 nilai",KNN banyak menemukan jarak yang sama; pohon hanya punya sedikit titik potong
+Skala berbeda jauh,Varians Previous Scores = 299.4 vs Ekstra = 0.25,Standardisasi tetap diperlukan untuk KNN dan Ridge

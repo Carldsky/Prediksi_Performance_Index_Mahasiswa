@@ -1,0 +1,501 @@
+Eksperimen,Model,Fold,RMSE
+A,Linear Regression,0,2.018492
+A,Linear Regression,1,2.061953
+A,Linear Regression,2,2.05351
+A,Linear Regression,3,1.988448
+A,Linear Regression,4,2.065193
+A,Linear Regression,5,2.015312
+A,Linear Regression,6,2.015426
+A,Linear Regression,7,2.108053
+A,Linear Regression,8,2.027035
+A,Linear Regression,9,2.018819
+A,Linear Regression,10,2.010457
+A,Linear Regression,11,2.109047
+A,Linear Regression,12,2.05874
+A,Linear Regression,13,1.967653
+A,Linear Regression,14,2.037891
+A,Linear Regression,15,1.973567
+A,Linear Regression,16,2.092626
+A,Linear Regression,17,2.094857
+A,Linear Regression,18,2.064351
+A,Linear Regression,19,1.955943
+A,Linear Regression,20,2.056039
+A,Linear Regression,21,2.043963
+A,Linear Regression,22,1.991219
+A,Linear Regression,23,2.071713
+A,Linear Regression,24,2.024959
+A,Ridge,0,2.018314
+A,Ridge,1,2.061899
+A,Ridge,2,2.053543
+A,Ridge,3,1.988532
+A,Ridge,4,2.065317
+A,Ridge,5,2.015401
+A,Ridge,6,2.01536
+A,Ridge,7,2.108055
+A,Ridge,8,2.02703
+A,Ridge,9,2.018808
+A,Ridge,10,2.010416
+A,Ridge,11,2.109092
+A,Ridge,12,2.058861
+A,Ridge,13,1.96763
+A,Ridge,14,2.037793
+A,Ridge,15,1.973634
+A,Ridge,16,2.092454
+A,Ridge,17,2.094811
+A,Ridge,18,2.064412
+A,Ridge,19,1.956055
+A,Ridge,20,2.056129
+A,Ridge,21,2.043938
+A,Ridge,22,1.991266
+A,Ridge,23,2.07164
+A,Ridge,24,2.024927
+A,KNN,0,2.917269
+A,KNN,1,2.997545
+A,KNN,2,3.041702
+A,KNN,3,2.999954
+A,KNN,4,3.076517
+A,KNN,5,3.027534
+A,KNN,6,2.993776
+A,KNN,7,2.981744
+A,KNN,8,2.940857
+A,KNN,9,2.975832
+A,KNN,10,3.059606
+A,KNN,11,3.041742
+A,KNN,12,3.025807
+A,KNN,13,2.912892
+A,KNN,14,2.972893
+A,KNN,15,3.055143
+A,KNN,16,3.008044
+A,KNN,17,3.004604
+A,KNN,18,3.083954
+A,KNN,19,2.917644
+A,KNN,20,3.083134
+A,KNN,21,2.980001
+A,KNN,22,3.049081
+A,KNN,23,2.930326
+A,KNN,24,2.996171
+A,Random Forest,0,2.363073
+A,Random Forest,1,2.368363
+A,Random Forest,2,2.325494
+A,Random Forest,3,2.298474
+A,Random Forest,4,2.387479
+A,Random Forest,5,2.337492
+A,Random Forest,6,2.319539
+A,Random Forest,7,2.422877
+A,Random Forest,8,2.348565
+A,Random Forest,9,2.339483
+A,Random Forest,10,2.348859
+A,Random Forest,11,2.393613
+A,Random Forest,12,2.382969
+A,Random Forest,13,2.266266
+A,Random Forest,14,2.337139
+A,Random Forest,15,2.313241
+A,Random Forest,16,2.40813
+A,Random Forest,17,2.421302
+A,Random Forest,18,2.343967
+A,Random Forest,19,2.318106
+A,Random Forest,20,2.367594
+A,Random Forest,21,2.335518
+A,Random Forest,22,2.314404
+A,Random Forest,23,2.381757
+A,Random Forest,24,2.334252
+A,Gradient Boosting,0,2.106239
+A,Gradient Boosting,1,2.152572
+A,Gradient Boosting,2,2.139303
+A,Gradient Boosting,3,2.08199
+A,Gradient Boosting,4,2.143618
+A,Gradient Boosting,5,2.091908
+A,Gradient Boosting,6,2.097158
+A,Gradient Boosting,7,2.196797
+A,Gradient Boosting,8,2.120721
+A,Gradient Boosting,9,2.073219
+A,Gradient Boosting,10,2.086873
+A,Gradient Boosting,11,2.174899
+A,Gradient Boosting,12,2.117835
+A,Gradient Boosting,13,2.060091
+A,Gradient Boosting,14,2.125537
+A,Gradient Boosting,15,2.052884
+A,Gradient Boosting,16,2.157491
+A,Gradient Boosting,17,2.153068
+A,Gradient Boosting,18,2.137912
+A,Gradient Boosting,19,2.028484
+A,Gradient Boosting,20,2.108221
+A,Gradient Boosting,21,2.095318
+A,Gradient Boosting,22,2.077968
+A,Gradient Boosting,23,2.161099
+A,Gradient Boosting,24,2.107493
+B,Linear Regression,0,2.020403
+B,Linear Regression,1,2.064433
+B,Linear Regression,2,2.054986
+B,Linear Regression,3,1.988918
+B,Linear Regression,4,2.067673
+B,Linear Regression,5,2.017381
+B,Linear Regression,6,2.015917
+B,Linear Regression,7,2.10845
+B,Linear Regression,8,2.02795
+B,Linear Regression,9,2.019469
+B,Linear Regression,10,2.013329
+B,Linear Regression,11,2.109411
+B,Linear Regression,12,2.059594
+B,Linear Regression,13,1.968284
+B,Linear Regression,14,2.039461
+B,Linear Regression,15,1.975407
+B,Linear Regression,16,2.09476
+B,Linear Regression,17,2.095578
+B,Linear Regression,18,2.065146
+B,Linear Regression,19,1.957316
+B,Linear Regression,20,2.056583
+B,Linear Regression,21,2.044132
+B,Linear Regression,22,1.991848
+B,Linear Regression,23,2.07269
+B,Linear Regression,24,2.025188
+B,Ridge,0,2.021075
+B,Ridge,1,2.063672
+B,Ridge,2,2.056613
+B,Ridge,3,1.988731
+B,Ridge,4,2.06718
+B,Ridge,5,2.017329
+B,Ridge,6,2.017145
+B,Ridge,7,2.108287
+B,Ridge,8,2.027971
+B,Ridge,9,2.019308
+B,Ridge,10,2.011841
+B,Ridge,11,2.109331
+B,Ridge,12,2.061634
+B,Ridge,13,1.969256
+B,Ridge,14,2.03895
+B,Ridge,15,1.974218
+B,Ridge,16,2.096289
+B,Ridge,17,2.095496
+B,Ridge,18,2.065055
+B,Ridge,19,1.957952
+B,Ridge,20,2.057058
+B,Ridge,21,2.044982
+B,Ridge,22,1.991657
+B,Ridge,23,2.072743
+B,Ridge,24,2.024869
+B,KNN,0,2.657232
+B,KNN,1,2.717737
+B,KNN,2,2.767341
+B,KNN,3,2.665165
+B,KNN,4,2.775832
+B,KNN,5,2.779045
+B,KNN,6,2.740155
+B,KNN,7,2.739469
+B,KNN,8,2.682867
+B,KNN,9,2.690405
+B,KNN,10,2.767112
+B,KNN,11,2.778881
+B,KNN,12,2.750786
+B,KNN,13,2.656356
+B,KNN,14,2.692639
+B,KNN,15,2.694884
+B,KNN,16,2.799391
+B,KNN,17,2.696232
+B,KNN,18,2.817224
+B,KNN,19,2.632985
+B,KNN,20,2.772932
+B,KNN,21,2.694422
+B,KNN,22,2.771952
+B,KNN,23,2.680516
+B,KNN,24,2.663487
+B,Random Forest,0,2.341207
+B,Random Forest,1,2.354874
+B,Random Forest,2,2.29337
+B,Random Forest,3,2.276316
+B,Random Forest,4,2.373114
+B,Random Forest,5,2.3012
+B,Random Forest,6,2.302474
+B,Random Forest,7,2.410009
+B,Random Forest,8,2.32666
+B,Random Forest,9,2.309251
+B,Random Forest,10,2.32369
+B,Random Forest,11,2.375725
+B,Random Forest,12,2.37038
+B,Random Forest,13,2.245036
+B,Random Forest,14,2.312624
+B,Random Forest,15,2.279972
+B,Random Forest,16,2.399828
+B,Random Forest,17,2.398038
+B,Random Forest,18,2.321639
+B,Random Forest,19,2.286467
+B,Random Forest,20,2.345526
+B,Random Forest,21,2.319141
+B,Random Forest,22,2.288457
+B,Random Forest,23,2.361338
+B,Random Forest,24,2.319146
+B,Gradient Boosting,0,2.146483
+B,Gradient Boosting,1,2.156214
+B,Gradient Boosting,2,2.173935
+B,Gradient Boosting,3,2.12412
+B,Gradient Boosting,4,2.179637
+B,Gradient Boosting,5,2.127992
+B,Gradient Boosting,6,2.127271
+B,Gradient Boosting,7,2.241054
+B,Gradient Boosting,8,2.146854
+B,Gradient Boosting,9,2.104048
+B,Gradient Boosting,10,2.153568
+B,Gradient Boosting,11,2.209329
+B,Gradient Boosting,12,2.153782
+B,Gradient Boosting,13,2.079124
+B,Gradient Boosting,14,2.133586
+B,Gradient Boosting,15,2.110045
+B,Gradient Boosting,16,2.222089
+B,Gradient Boosting,17,2.19789
+B,Gradient Boosting,18,2.14247
+B,Gradient Boosting,19,2.068861
+B,Gradient Boosting,20,2.158239
+B,Gradient Boosting,21,2.141523
+B,Gradient Boosting,22,2.11375
+B,Gradient Boosting,23,2.18811
+B,Gradient Boosting,24,2.133266
+C,Linear Regression,0,2.087763
+C,Linear Regression,1,2.310368
+C,Linear Regression,2,2.142555
+C,Linear Regression,3,2.082067
+C,Linear Regression,4,2.317338
+C,Linear Regression,5,2.215796
+C,Linear Regression,6,2.243685
+C,Linear Regression,7,2.340501
+C,Linear Regression,8,2.124205
+C,Linear Regression,9,2.122148
+C,Linear Regression,10,2.274056
+C,Linear Regression,11,2.20556
+C,Linear Regression,12,2.300097
+C,Linear Regression,13,2.056563
+C,Linear Regression,14,2.256235
+C,Linear Regression,15,2.213941
+C,Linear Regression,16,2.33534
+C,Linear Regression,17,2.3351
+C,Linear Regression,18,2.309279
+C,Linear Regression,19,2.024466
+C,Linear Regression,20,2.161713
+C,Linear Regression,21,2.145327
+C,Linear Regression,22,2.249493
+C,Linear Regression,23,2.153353
+C,Linear Regression,24,2.23765
+C,Ridge,0,2.087657
+C,Ridge,1,2.310359
+C,Ridge,2,2.142573
+C,Ridge,3,2.082122
+C,Ridge,4,2.317461
+C,Ridge,5,2.215899
+C,Ridge,6,2.243621
+C,Ridge,7,2.340532
+C,Ridge,8,2.124207
+C,Ridge,9,2.122127
+C,Ridge,10,2.274055
+C,Ridge,11,2.205576
+C,Ridge,12,2.30014
+C,Ridge,13,2.056599
+C,Ridge,14,2.256201
+C,Ridge,15,2.214012
+C,Ridge,16,2.335228
+C,Ridge,17,2.335078
+C,Ridge,18,2.309277
+C,Ridge,19,2.024577
+C,Ridge,20,2.161789
+C,Ridge,21,2.14526
+C,Ridge,22,2.249578
+C,Ridge,23,2.153253
+C,Ridge,24,2.237712
+C,KNN,0,2.367729
+C,KNN,1,2.453491
+C,KNN,2,2.37758
+C,KNN,3,2.313387
+C,KNN,4,2.412651
+C,KNN,5,2.331543
+C,KNN,6,2.381018
+C,KNN,7,2.485808
+C,KNN,8,2.330292
+C,KNN,9,2.368485
+C,KNN,10,2.38136
+C,KNN,11,2.433291
+C,KNN,12,2.452711
+C,KNN,13,2.257749
+C,KNN,14,2.370908
+C,KNN,15,2.37269
+C,KNN,16,2.424252
+C,KNN,17,2.441401
+C,KNN,18,2.396098
+C,KNN,19,2.273011
+C,KNN,20,2.434202
+C,KNN,21,2.348036
+C,KNN,22,2.347467
+C,KNN,23,2.36378
+C,KNN,24,2.374944
+C,Random Forest,0,2.451697
+C,Random Forest,1,2.43417
+C,Random Forest,2,2.438706
+C,Random Forest,3,2.446113
+C,Random Forest,4,2.414269
+C,Random Forest,5,2.308599
+C,Random Forest,6,2.351636
+C,Random Forest,7,2.482946
+C,Random Forest,8,2.417565
+C,Random Forest,9,2.448907
+C,Random Forest,10,2.3836
+C,Random Forest,11,2.540452
+C,Random Forest,12,2.420724
+C,Random Forest,13,2.365853
+C,Random Forest,14,2.365595
+C,Random Forest,15,2.358727
+C,Random Forest,16,2.428157
+C,Random Forest,17,2.442278
+C,Random Forest,18,2.406623
+C,Random Forest,19,2.428879
+C,Random Forest,20,2.47725
+C,Random Forest,21,2.473474
+C,Random Forest,22,2.329183
+C,Random Forest,23,2.445201
+C,Random Forest,24,2.358459
+C,Gradient Boosting,0,2.167537
+C,Gradient Boosting,1,2.375052
+C,Gradient Boosting,2,2.206542
+C,Gradient Boosting,3,2.167789
+C,Gradient Boosting,4,2.35418
+C,Gradient Boosting,5,2.255789
+C,Gradient Boosting,6,2.289975
+C,Gradient Boosting,7,2.403818
+C,Gradient Boosting,8,2.188183
+C,Gradient Boosting,9,2.168794
+C,Gradient Boosting,10,2.319217
+C,Gradient Boosting,11,2.252796
+C,Gradient Boosting,12,2.341495
+C,Gradient Boosting,13,2.132265
+C,Gradient Boosting,14,2.312656
+C,Gradient Boosting,15,2.264078
+C,Gradient Boosting,16,2.369088
+C,Gradient Boosting,17,2.374028
+C,Gradient Boosting,18,2.356141
+C,Gradient Boosting,19,2.087944
+C,Gradient Boosting,20,2.202825
+C,Gradient Boosting,21,2.183943
+C,Gradient Boosting,22,2.291058
+C,Gradient Boosting,23,2.2275
+C,Gradient Boosting,24,2.287988
+D,Linear Regression,0,2.066167
+D,Linear Regression,1,2.287337
+D,Linear Regression,2,2.121924
+D,Linear Regression,3,2.034768
+D,Linear Regression,4,2.270782
+D,Linear Regression,5,2.195965
+D,Linear Regression,6,2.212287
+D,Linear Regression,7,2.301824
+D,Linear Regression,8,2.081907
+D,Linear Regression,9,2.092694
+D,Linear Regression,10,2.238464
+D,Linear Regression,11,2.170953
+D,Linear Regression,12,2.271443
+D,Linear Regression,13,2.032674
+D,Linear Regression,14,2.211613
+D,Linear Regression,15,2.172785
+D,Linear Regression,16,2.305959
+D,Linear Regression,17,2.303281
+D,Linear Regression,18,2.259787
+D,Linear Regression,19,2.009316
+D,Linear Regression,20,2.124314
+D,Linear Regression,21,2.116326
+D,Linear Regression,22,2.217793
+D,Linear Regression,23,2.12106
+D,Linear Regression,24,2.21013
+D,Ridge,0,2.066626
+D,Ridge,1,2.287436
+D,Ridge,2,2.121723
+D,Ridge,3,2.03505
+D,Ridge,4,2.270444
+D,Ridge,5,2.196363
+D,Ridge,6,2.212084
+D,Ridge,7,2.30155
+D,Ridge,8,2.082267
+D,Ridge,9,2.092709
+D,Ridge,10,2.23788
+D,Ridge,11,2.171063
+D,Ridge,12,2.271748
+D,Ridge,13,2.032972
+D,Ridge,14,2.21166
+D,Ridge,15,2.17295
+D,Ridge,16,2.306331
+D,Ridge,17,2.303253
+D,Ridge,18,2.259509
+D,Ridge,19,2.009401
+D,Ridge,20,2.124811
+D,Ridge,21,2.115978
+D,Ridge,22,2.21765
+D,Ridge,23,2.121254
+D,Ridge,24,2.210176
+D,KNN,0,2.56874
+D,KNN,1,2.445259
+D,KNN,2,2.588292
+D,KNN,3,2.56966
+D,KNN,4,2.458156
+D,KNN,5,2.406944
+D,KNN,6,2.365374
+D,KNN,7,2.45327
+D,KNN,8,2.488915
+D,KNN,9,2.629485
+D,KNN,10,2.421676
+D,KNN,11,2.68276
+D,KNN,12,2.480756
+D,KNN,13,2.452765
+D,KNN,14,2.398926
+D,KNN,15,2.379541
+D,KNN,16,2.48452
+D,KNN,17,2.463627
+D,KNN,18,2.412244
+D,KNN,19,2.486875
+D,KNN,20,2.623998
+D,KNN,21,2.52538
+D,KNN,22,2.394341
+D,KNN,23,2.615693
+D,KNN,24,2.40804
+D,Random Forest,0,2.379766
+D,Random Forest,1,2.595481
+D,Random Forest,2,2.341769
+D,Random Forest,3,2.30737
+D,Random Forest,4,2.632099
+D,Random Forest,5,2.556178
+D,Random Forest,6,2.501377
+D,Random Forest,7,2.662849
+D,Random Forest,8,2.332366
+D,Random Forest,9,2.353904
+D,Random Forest,10,2.544698
+D,Random Forest,11,2.407597
+D,Random Forest,12,2.623907
+D,Random Forest,13,2.285773
+D,Random Forest,14,2.602391
+D,Random Forest,15,2.575096
+D,Random Forest,16,2.643481
+D,Random Forest,17,2.666446
+D,Random Forest,18,2.563405
+D,Random Forest,19,2.328873
+D,Random Forest,20,2.350523
+D,Random Forest,21,2.351391
+D,Random Forest,22,2.508662
+D,Random Forest,23,2.392372
+D,Random Forest,24,2.593042
+D,Gradient Boosting,0,2.155274
+D,Gradient Boosting,1,2.32308
+D,Gradient Boosting,2,2.194413
+D,Gradient Boosting,3,2.137116
+D,Gradient Boosting,4,2.32848
+D,Gradient Boosting,5,2.274929
+D,Gradient Boosting,6,2.269001
+D,Gradient Boosting,7,2.381144
+D,Gradient Boosting,8,2.157146
+D,Gradient Boosting,9,2.125379
+D,Gradient Boosting,10,2.304691
+D,Gradient Boosting,11,2.224973
+D,Gradient Boosting,12,2.333747
+D,Gradient Boosting,13,2.091575
+D,Gradient Boosting,14,2.287962
+D,Gradient Boosting,15,2.255887
+D,Gradient Boosting,16,2.362723
+D,Gradient Boosting,17,2.362932
+D,Gradient Boosting,18,2.304389
+D,Gradient Boosting,19,2.079464
+D,Gradient Boosting,20,2.180752
+D,Gradient Boosting,21,2.167705
+D,Gradient Boosting,22,2.274085
+D,Gradient Boosting,23,2.208833
+D,Gradient Boosting,24,2.269568

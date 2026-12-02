@@ -1,0 +1,5 @@
+Fitur baru,Rumus,Informasi yang diharapkan,Min,Max,r dengan target,Fitur asal paling mirip,r dengan fitur asal
+Hours_x_PrevScores,Hours Studied × Previous Scores,Apakah manfaat jam belajar bergantung pada kemampuan awal (interaksi)?,40.0,891.0,0.722,Hours Studied,0.8771
+Papers_per_Hour,Sample Question Papers Practiced ÷ Hours Studied,Intensitas latihan soal per jam belajar,0.0,9.0,-0.2138,Hours Studied,-0.5883
+Hours_Squared,Hours Studied²,Kelengkungan efek jam belajar (diminishing/increasing return),1.0,81.0,0.3642,Hours Studied,0.9751
+PrevScores_Squared,Previous Scores²,Kelengkungan efek nilai sebelumnya,1600.0,9801.0,0.9098,Previous Scores,0.994
